@@ -1,6 +1,6 @@
 # rtsp-supervisor
 
-[![ci](https://github.com/RobinChiHsu/rtsp-supervisor/actions/workflows/ci.yml/badge.svg)](https://github.com/RobinChiHsu/rtsp-supervisor/actions/workflows/ci.yml)
+[![ci](https://github.com/hschuiso/rtsp-supervisor/actions/workflows/ci.yml/badge.svg)](https://github.com/hschuiso/rtsp-supervisor/actions/workflows/ci.yml)
 
 Keep an RTSP camera (or any video source) flowing in an asyncio application, even when the network,
 the camera or the decoder misbehaves.
